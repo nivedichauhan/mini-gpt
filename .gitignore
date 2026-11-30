@@ -1,0 +1,13 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Model weights & local tokenizer cache (too large for Git)
+checkpoints/
+
+# Downloaded external datasets (re-create with download_data.py)
+data/stories.txt
+data/shakespeare.txt

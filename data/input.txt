@@ -1,0 +1,59 @@
+Once upon a time, in a quiet valley surrounded by tall pine trees, lived a curious fox named Pip.
+Every morning, Pip walked down the winding stone path to the river to watch the silver fish leap above the water.
+"Good morning, River," Pip said softly. The river answered only with a steady murmur over smooth pebbles.
+One autumn day, Pip found a small brass compass half buried beneath golden leaves.
+The needle spun slowly before pointing straight toward the misty ridge at the edge of the forest.
+"I wonder what waits beyond the ridge," Pip whispered, tucking the compass into a woven satchel.
+
+User: What is a language model?
+Assistant: A language model learns patterns in text so it can predict the next token given the words before it.
+
+User: Why do we use attention in a Transformer?
+Assistant: Attention lets each token look directly at earlier tokens in the context window and decide which ones matter most.
+
+User: What does temperature do during text generation?
+Assistant: Lower temperature makes predictions sharper and more predictable, while higher temperature increases variety and surprise.
+
+Once upon a time, a young clockmaker named Mara built a pocket watch that ticked only when someone told the truth.
+At first, the townspeople laughed, thinking it was merely a clever spring hidden inside a brass case.
+Soon, however, merchants noticed the watch paused whenever a price was stretched too far.
+Before long, the whole market spoke more carefully, and Mara smiled as the tiny gears kept steady time.
+At dusk, she wound the key twice and placed the watch beside the lantern on her wooden workbench.
+
+Once upon a time, an old owl perched high in an oak tree kept a library of fallen feathers and forgotten tales.
+Whenever a traveler grew lost in the dark woods, the owl dropped a glowing feather to mark the safest trail home.
+"Follow the warm light, not the loudest wind," the owl called from the branches above.
+Many travelers returned years later to leave acorns and warm bread at the base of the great oak.
+
+User: How do neural networks learn?
+Assistant: They compare their predictions against target answers using a loss function, compute gradients with backpropagation, and nudge their weights with an optimizer like AdamW.
+
+User: Why does training need a validation split?
+Assistant: A validation split measures whether the model generalizes to unseen text instead of simply memorizing the training examples.
+
+User: What is overfitting?
+Assistant: Overfitting happens when a model memorizes noise or exact lines from the training set and performs poorly on new inputs.
+
+Once upon a time, a small paper boat sailed out of a rain puddle and down a cobbled street toward the harbor.
+Its captain was a beetle wearing a tiny acorn cap, steering with a blade of dry grass.
+Past the bakery, past the ringing tram bell, and past the stone fountain the little boat drifted.
+When the sun finally broke through the clouds, the puddle dried up, and the beetle climbed onto a warm brick to rest.
+
+Once upon a time, high above the sea cliffs, a lighthouse keeper named Bram polished the great glass lens every afternoon.
+Even when storms rattled the iron shutters, the beam turned steadily across the dark waves.
+Sailors miles away looked for that sweeping white star to guide their ships safely past the rocks.
+Every winter, Bram wrote down the names of the vessels that passed safely beneath the cliff.
+
+User: What is causal masking?
+Assistant: Causal masking hides future tokens during training so the model only uses past and present context to predict the next token.
+
+User: Why do we split text into subword tokens in real LLMs?
+Assistant: Subword tokens keep the vocabulary compact while representing common words as single tokens and rare words as smaller pieces.
+
+User: What is supervised fine-tuning?
+Assistant: Supervised fine-tuning trains a pretrained base model on example prompt-and-answer pairs so it learns to follow instructions cleanly.
+
+Once upon a time, in a workshop filled with jars of colored glass, a boy named Leo learned to paint windows for winter mornings.
+When frost crept across the panes, sunlight turned his blue and amber glass into shimmering castles on the floor.
+People walked miles through the snow just to warm their hands by the stove and admire the bright patterns.
+Leo kept every broken shard in a cedar box, believing even tiny pieces could still catch the light.
